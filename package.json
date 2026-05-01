@@ -1,0 +1,19 @@
+{
+  "name": "panels-layout",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Tab/split panel layout — drag-drop tabs, split zones, stack mode. Host app provides panel components via configureLayout({ components }).",
+  "svelte": "src/index.js",
+  "exports": {
+    ".": {
+      "svelte": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "svelte": "^5.0.0"
+  }
+}
